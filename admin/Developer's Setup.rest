@@ -123,7 +123,7 @@ To install all requirements, you can use one of the file in the ``MiCorr/require
 
 1. Install the required Ubuntu packages::
 
-   $ sudo apt-get install libpq-dev python-dev postgresql graphviz graphviz-dev
+   $ sudo apt-get install libpq-dev python-dev postgresql graphviz graphviz-dev libmemcached-dev
 
 2. From the ``MiCorr`` directory, type (you have to lauch it from your *activated* virtualenv!)::
 
