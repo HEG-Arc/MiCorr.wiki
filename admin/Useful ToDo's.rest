@@ -1,2 +1,14 @@
 Useful ToDo's
 =============
+
+SSH
+---
+* SSH key auth on Linux: https://help.ubuntu.com/community/SSH/OpenSSH/Keys
+* SSH key auth on Windows (Putty): http://www.howtoforge.com/how-to-configure-ssh-keys-authentication-with-putty-and-linux-server-in-5-quick-steps
+
+reStructuredText
+----------------
+* A ReStructuredText Primer (HTML file, or text source): http://docutils.sourceforge.net/docs/user/rst/quickstart.html
+* Quick reStructuredText (user reference): http://docutils.sourceforge.net/docs/user/rst/quickref.html
+* reStructuredText Cheat Sheet: http://docutils.sourceforge.net/docs/user/rst/cheatsheet.html
+From: http://docutils.sourceforge.net/rst.html
