@@ -78,17 +78,17 @@ The projects repository is hosted on GitHub. We use three branches: master, proj
 
 3. Clone the master branch::
 
-   $ git clone https://github.com/HEG-Arc/MiCorr.git
+   $ git clone git@github.com:HEG-Arc/MiCorr.git
 
 4. Clone the project branch (project administration)::
 
    $ mkdir MiCorr-project
-   $ git clone https://github.com/HEG-Arc/MiCorr.git -b project MiCorr-project
+   $ git clone git@github.com:HEG-Arc/MiCorr.git -b project MiCorr-project
 
 5. Clone the gh-pages branch (documentation)::
 
    $ mkdir MiCorr-docs
-   $ git clone https://github.com/HEG-Arc/MiCorr.git -b gh-pages MiCorr-docs/html
+   $ git clone git@github.com:HEG-Arc/MiCorr.git -b gh-pages MiCorr-docs/html
 
 Postactivate script
 -------------------
