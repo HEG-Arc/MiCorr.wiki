@@ -1,6 +1,3 @@
-Useful ToDo's
-=============
-
 SSH
 ---
 * SSH key auth on Linux: https://help.ubuntu.com/community/SSH/OpenSSH/Keys
