@@ -40,9 +40,9 @@ PyCharm
 
 JetBrains PyCharm — Python IDE with complete set of tools for productive development with Python programming language. In addition, the IDE provides high-class capabilities for professional Web development with Django framework (from JetBRAINS' website).
 
-1. Download **PyCharm 2.7** from http://download.jetbrains.com/python/pycharm-2.7.3.tar.gz and extract the files
+1. Download **PyCharm 3.#** from http://www.jetbrains.com/pycharm/download/ and extract the files
 
-2. Run ``pycharm.sh`` from the ``pycharm-2.7.3/bin`` directory
+2. Run ``pycharm.sh`` from the ``pycharm-3.#/bin`` directory
 
 3. Select licence type, and set the Keymap scheme to **Default for Gnome**, select **Dracula** as IDE theme and Editor colors and fonts
 
@@ -100,7 +100,7 @@ In order to activate the virtualenv and move to the working directory, you can c
    #!/bin/bash
    # This hook is run after this virtualenv is activated.
    export DJANGO_DEBUG=True
-   export DJANGO_SETTINGS_MODULE=micorr.settings.<LOCAL>
+   export DJANGO_SETTINGS_MODULE=config.<LOCAL>
    export MICORR_SECRET_KEY=uhellomicorrx
    export MICORR_DATABASE_USER=<USER>
    export MICORR_DATABASE_PASSWORD=<PASSWD>
@@ -145,7 +145,7 @@ Configure PyCharm
     ::
 
       Django project root:  /home/dd/Dev/projects/MiCorr/micorr
-      Settings:             micorr/settings/local.py
+      Settings:             micorr/config/local.py
       Manage scipt:         manage.py
 
    2. Virtualenv support is configured in ``File -> Settings -> Project Interpreters -> Python Interpreters``. Choose **+** to create a new **local** interpreter.
@@ -161,7 +161,7 @@ Configure PyCharm
    Name                        Value
    =========================== ========================
    MICORR_DATABASE_PASSWORD    <PASSWD>
-   DJANGO_SETTINGS_MODULE      micorr.settings.<LOCAL>
+   DJANGO_SETTINGS_MODULE      config.<LOCAL>
    =========================== ========================
 
 5. Add a GitHub server in ``Tools -> Tasks & Contexts -> Configure Servers`` with the following configuration::
