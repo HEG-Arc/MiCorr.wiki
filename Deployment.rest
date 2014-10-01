@@ -1,3 +1,15 @@
+Updates
+-------
+
+This should be automated! But until it's done you can follow these steps...
+
+#. Log on the server as user *micorr*
+#. Activate the virtual environment: ``workon micorr``
+#. Pull the current version from GitHub: ``git pull``
+#. If needed, run the migrations: ``./manage.py migrate``
+#. If needed, collect static files: ``./manage.py collectstatic``
+#. Reload Apache: ``sudo service apache2 reload``
+
 Apache
 ------
 
