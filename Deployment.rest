@@ -1,3 +1,33 @@
+Continuous integration
+----------------------
+
+We use Travis-ci to run our integration. After the build succeed, travis send a notification to the server in order to launch the deployment process.
+
+Manually update
+***************
+
+To manually update the server, you can run (need to be in sudoers):
+
+``/home/micorr/deploy.sh 1``
+
+Deployment script
+*****************
+Put the following script in /home/micorr::
+
+ #/usr/bin/sh
+ 
+ sudo su micorr <<'EOF'
+ source /home/micorr/.virtualenvs/micorr/bin/postactivate
+ /usr/bin/git pull
+ /home/micorr/.virtualenvs/micorr/bin/python manage.py migrate --settings=config --configuration=Development
+ /home/micorr/.virtualenvs/micorr/bin/python manage.py collectstatic --noinput --settings=config --configuration=Development
+ sudo service apache2 reload
+ EOF
+ out=$(cat /tmp/deploy.out)
+ error=$(cat /tmp/deploy.error)
+ wget --post-data="out=$out&error=$error" --append-output='/tmp/deploy.out' --output-document='-' http://micorr-dev.ig.he-arc.ch/dev/pull/$1/
+ echo "All done for build $1!"
+
 Updates
 -------
 
