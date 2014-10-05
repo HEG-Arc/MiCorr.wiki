@@ -1,0 +1,13 @@
+Workflow
+--------
+
+The main workflow uses two branches: ``master`` and ``develop`` as presented in http://nvie.com/posts/a-successful-git-branching-model/
+
+The *master* is the production branch and *develop* is the development branch used by the CI process.
+
+Ressources
+----------
+
+* http://git-scm.com/book
+* https://pragprog.com/book/tsgit/pragmatic-version-control-using-git
+
