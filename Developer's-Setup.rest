@@ -127,7 +127,7 @@ To install all requirements, you can use one of the file in the ``MiCorr/require
 
 2. From the ``MiCorr`` directory, type (you have to lauch it from your *activated* virtualenv!)::
 
-   $ pip install -r requirements/development.txt
+   $ pip install -r requirements/local.txt
 
 Configure PyCharm
 -----------------
