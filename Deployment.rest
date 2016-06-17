@@ -82,5 +82,6 @@ That's it ;-)
 
 # Neo4j
 
-cd /home/micorr/neo4j-community-X.X.X
-bin/neo4j start|stop
+``cd /home/micorr/neo4j-community-X.X.X``
+
+``bin/neo4j start|stop``
